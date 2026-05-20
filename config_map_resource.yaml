@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: config-map-resource
+data:
+  APP_ENV: "dev"
+  APP_NAME: "application"
